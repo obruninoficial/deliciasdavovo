@@ -192,11 +192,11 @@ function renderCart() {
 // Funções de contato
 function openWhatsApp() {
     const message = encodeURIComponent("Olá! Gostaria de fazer um pedido na Delícias da Vovó!");
-    window.open(`https://wa.me/5511999999999?text=${message}`, '_blank');
+    window.open(`https://wa.me/5515996214333?text=${message}`, '_blank');
 }
 
 function openInstagram() {
-    window.open('https://instagram.com/deliciasdavovo', '_blank');
+    window.open('https://instagram.com/o_brunin_', '_blank');
 }
 
 // Inicialização
