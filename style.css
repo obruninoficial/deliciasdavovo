@@ -1,0 +1,401 @@
+/* Reset e configurações globais */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', 'Cantarell', sans-serif;
+    background-color: #fceae8;
+    color: #7a4b3a;
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+.app-container {
+    min-height: 100vh;
+}
+
+.max-width-container {
+    max-width: 384px;
+    margin: 0 auto;
+}
+
+/* Navegação entre páginas */
+.page {
+    display: none;
+    min-height: 100vh;
+}
+
+.page.active {
+    display: block;
+}
+
+/* Tipografia */
+.main-title {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 32px;
+    margin-bottom: 32px;
+    color: #92400e;
+    text-align: center;
+}
+
+.page-title {
+    font-family: 'Brush Script MT', cursive;
+    font-size: 32px;
+    margin-bottom: 24px;
+    color: #92400e;
+    text-align: center;
+}
+
+/* Layout das páginas */
+.home-content,
+.menu-content,
+.cart-content,
+.contact-content,
+.thank-you-content {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+    padding: 20px;
+}
+
+/* Logo */
+.logo-container {
+    width: 144px;
+    height: 144px;
+    border-radius: 50%;
+    background-color: white;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 32px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    overflow: hidden;
+}
+
+.logo-img {
+    width: 128px;
+    height: 128px;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+/* Botões */
+.button-container {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    width: 100%;
+    max-width: 320px;
+}
+
+.btn {
+    padding: 16px 24px;
+    border-radius: 12px;
+    border: none;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 500;
+    width: 100%;
+    transition: all 0.2s;
+    text-decoration: none;
+    display: inline-block;
+    text-align: center;
+}
+
+.btn-primary {
+    background-color: #92400e;
+    color: white;
+}
+
+.btn-primary:hover {
+    background-color: #78350f;
+}
+
+.btn-outline {
+    background-color: transparent;
+    color: #92400e;
+    border: 1px solid #92400e;
+}
+
+.btn-outline:hover {
+    background-color: #fef7f0;
+}
+
+.btn-sm {
+    padding: 8px 12px;
+    font-size: 14px;
+}
+
+/* Menu Grid */
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+    width: 100%;
+    max-width: 384px;
+    margin-bottom: 32px;
+}
+
+.menu-item {
+    padding: 16px;
+    text-align: center;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.menu-item img {
+    width: 60px;
+    height: 60px;
+    margin: 0 auto 12px;
+    border-radius: 8px;
+    object-fit: cover;
+}
+
+.menu-item-name {
+    margin-bottom: 4px;
+    color: #92400e;
+    font-weight: 500;
+}
+
+.menu-item-price {
+    margin-bottom: 12px;
+    color: #92400e;
+}
+
+.quantity-controls {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.quantity-btn {
+    width: 32px;
+    height: 32px;
+    border-radius: 8px;
+    border: 1px solid #92400e;
+    background-color: transparent;
+    color: #92400e;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 18px;
+    font-weight: bold;
+}
+
+.quantity-btn:hover {
+    background-color: #fef7f0;
+}
+
+.quantity-btn.add {
+    background-color: #92400e;
+    color: white;
+}
+
+.quantity-btn.add:hover {
+    background-color: #78350f;
+}
+
+.quantity-display {
+    color: #92400e;
+    min-width: 20px;
+    font-weight: 500;
+}
+
+/* Carrinho */
+.cart-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 32px;
+}
+
+.empty-message {
+    color: #92400e;
+    margin-bottom: 24px;
+    font-size: 16px;
+}
+
+.cart-items {
+    width: 100%;
+    max-width: 384px;
+    margin-bottom: 32px;
+}
+
+.cart-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 12px;
+    color: #92400e;
+    background-color: white;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.cart-total {
+    border-top: 1px solid #fed7aa;
+    padding-top: 16px;
+    margin-top: 16px;
+    background-color: white;
+    border-radius: 8px;
+    padding: 12px;
+    box-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
+}
+
+.total-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #92400e;
+}
+
+.total-price {
+    font-size: 18px;
+    font-weight: 600;
+}
+
+.cart-message {
+    color: #92400e;
+    margin-bottom: 32px;
+    font-style: italic;
+}
+
+/* Contato */
+.contact-message {
+    color: #92400e;
+    margin-bottom: 24px;
+    font-size: 16px;
+}
+
+.social-icons {
+    display: flex;
+    gap: 24px;
+    justify-content: center;
+    margin-bottom: 32px;
+}
+
+.social-icon {
+    width: 56px;
+    height: 56px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    cursor: pointer;
+    transition: all 0.2s;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.social-icon.whatsapp {
+    background-color: #10b981;
+}
+
+.social-icon.whatsapp:hover {
+    background-color: #059669;
+}
+
+.social-icon.instagram {
+    background-color: #ec4899;
+}
+
+.social-icon.instagram:hover {
+    background-color: #db2777;
+}
+
+.social-icon .icon {
+    width: 28px;
+    height: 28px;
+}
+
+/* Página de agradecimento */
+.success-icon {
+    width: 96px;
+    height: 96px;
+    background-color: #dcfce7;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 24px;
+}
+
+.check-icon {
+    width: 48px;
+    height: 48px;
+    color: #16a34a;
+}
+
+.thank-you-message {
+    background-color: white;
+    border-radius: 12px;
+    padding: 24px;
+    box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+    margin-bottom: 32px;
+    max-width: 384px;
+}
+
+.thank-you-message p {
+    color: #92400e;
+    margin-bottom: 16px;
+}
+
+.thank-you-message p:last-child {
+    margin-bottom: 0;
+}
+
+.small-text {
+    font-size: 14px;
+    color: #a16207;
+}
+
+.thank-you-tagline {
+    color: #92400e;
+    margin-bottom: 32px;
+    font-style: italic;
+}
+
+/* Responsividade */
+@media (max-width: 480px) {
+    .menu-grid {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+    
+    .button-container {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+    
+    .cart-items {
+        max-width: 100%;
+        padding: 0 10px;
+    }
+    
+    .thank-you-message {
+        max-width: 100%;
+        margin: 0 10px 32px;
+    }
+}
+
+/* Estados de loading e transições */
+.fade-in {
+    opacity: 0;
+    animation: fadeIn 0.3s ease-in-out forwards;
+}
+
+@keyframes fadeIn {
+    to {
+        opacity: 1;
+    }
+}
